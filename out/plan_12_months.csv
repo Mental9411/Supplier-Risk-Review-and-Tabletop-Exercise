@@ -1,0 +1,13 @@
+month,milestone,owner,success_measure
+M1,Appoint executive risk owner and supplier owners; freeze unapproved shared accounts; request evidence from Ghar Helpdesk and CloudKuteer.,COO / Security Lead,Named owners; requests acknowledged within 5 business days.
+M2,Replace Ghar Helpdesk shared account with named accounts and MFA; review privileged access.,IT Operations / Ghar Helpdesk,100% named agents; MFA evidence; access review signed.
+M3,Run CloudKuteer restore test and document RTO/RPO; remediate or formally accept old admin accounts.,IT Operations / CloudKuteer,Successful restore evidence; admin account inventory.
+M4,Implement secure salary-file exchange for AuditKosh; prohibit password-in-follow-up-email.,Finance / AuditKosh,Test transfer; no email attachment/password workflow.
+M5,Segment CamVaani recorder network; disable standing remote access; rotate shared installer credential.,Network Team / CamVaani,Firewall test; named access; remote access approval log.
+M6,Amend Sandesh SMS retention and incident notice clauses; verify deletion process.,Legal / Procurement,Signed DPA/contract addendum; deletion certificate.
+M7,Enable Booking Console MFA and test marketing account separation.,IT Operations / MailPatrika,MFA coverage report; access test.
+M8,Reassess supplier assurance documents; reject expired certificates and collect current reports.,Procurement / Security,Current independent assurance for all A suppliers.
+M9,Run tabletop exercise with at least four participants; record timestamps and decisions.,Security Lead,Completed attendance-free role log and four or more actions.
+M10,Test passenger notification workflow and CERT-In escalation decision tree.,Legal / Customer Care,Approved templates; timed escalation drill.
+M11,Re-score suppliers and residual risks; confirm budget actuals.,Risk Owner / Finance,Updated register; variance within approved tolerance.
+M12,Present annual supplier risk review to owner; approve next-year plan.,COO / Security Lead,Management sign-off and next-cycle owners.

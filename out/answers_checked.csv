@@ -1,0 +1,81 @@
+supplier,question_no,question,answer,comment,review_status,review_note
+Sandesh SMS,1,Second step for all staff who can reach our data,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+Sandesh SMS,2,Data is encrypted when stored,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+Sandesh SMS,3,Yearly check by an independent party,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+Sandesh SMS,4,Backups are restored as a test each year,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+Sandesh SMS,5,We are told about an incident within 24 hours,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+Sandesh SMS,6,Our data is deleted within 30 days after the contract ends,yes,,wrong,"Contract says message records are retained for 24 months after contract end, contradicting deletion within 30 days."
+Sandesh SMS,7,Only named people can reach our data,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+Sandesh SMS,8,Other companies that process our data are listed,no,,no,Supplier answered no; record as an acknowledged control gap.
+Payrekha,1,Second step for all staff who can reach our data,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+Payrekha,2,Data is encrypted when stored,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+Payrekha,3,Yearly check by an independent party,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+Payrekha,4,Backups are restored as a test each year,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+Payrekha,5,We are told about an incident within 24 hours,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+Payrekha,6,Our data is deleted within 30 days after the contract ends,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+Payrekha,7,Only named people can reach our data,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+Payrekha,8,Other companies that process our data are listed,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+CamVaani,1,Second step for all staff who can reach our data,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+CamVaani,2,Data is encrypted when stored,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+CamVaani,3,Yearly check by an independent party,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+CamVaani,4,Backups are restored as a test each year,no,,no,Supplier answered no; record as an acknowledged control gap.
+CamVaani,5,We are told about an incident within 24 hours,no,,no,Supplier answered no; record as an acknowledged control gap.
+CamVaani,6,Our data is deleted within 30 days after the contract ends,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+CamVaani,7,Only named people can reach our data,yes,,wrong,The shared installer account was used from four different cities in one week; named-user accountability is not demonstrated.
+CamVaani,8,Other companies that process our data are listed,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+RosterMitra,1,Second step for all staff who can reach our data,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+RosterMitra,2,Data is encrypted when stored,yes,,wrong,Supplier help page says leave reasons are stored as plain text.
+RosterMitra,3,Yearly check by an independent party,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+RosterMitra,4,Backups are restored as a test each year,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+RosterMitra,5,We are told about an incident within 24 hours,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+RosterMitra,6,Our data is deleted within 30 days after the contract ends,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+RosterMitra,7,Only named people can reach our data,no,,no,Supplier answered no; record as an acknowledged control gap.
+RosterMitra,8,Other companies that process our data are listed,no,,no,Supplier answered no; record as an acknowledged control gap.
+Ghar Helpdesk,1,Second step for all staff who can reach our data,yes,,wrong,Evidence photo shows a shared login and explicitly says there is no second step.
+Ghar Helpdesk,2,Data is encrypted when stored,no,,no,Supplier answered no; record as an acknowledged control gap.
+Ghar Helpdesk,3,Yearly check by an independent party,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+Ghar Helpdesk,4,Backups are restored as a test each year,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+Ghar Helpdesk,5,We are told about an incident within 24 hours,no,,no,Supplier answered no; record as an acknowledged control gap.
+Ghar Helpdesk,6,Our data is deleted within 30 days after the contract ends,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+Ghar Helpdesk,7,Only named people can reach our data,yes,,wrong,Six people use the same ghar.night login; access is not limited to individually named people.
+Ghar Helpdesk,8,Other companies that process our data are listed,no,,no,Supplier answered no; record as an acknowledged control gap.
+TyreSathi,1,Second step for all staff who can reach our data,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+TyreSathi,2,Data is encrypted when stored,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+TyreSathi,3,Yearly check by an independent party,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+TyreSathi,4,Backups are restored as a test each year,no,,no,Supplier answered no; record as an acknowledged control gap.
+TyreSathi,5,We are told about an incident within 24 hours,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+TyreSathi,6,Our data is deleted within 30 days after the contract ends,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+TyreSathi,7,Only named people can reach our data,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+TyreSathi,8,Other companies that process our data are listed,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+CloudKuteer,1,Second step for all staff who can reach our data,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+CloudKuteer,2,Data is encrypted when stored,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+CloudKuteer,3,Yearly check by an independent party,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+CloudKuteer,4,Backups are restored as a test each year,yes,,wrong,Engineer says no restore test has ever been performed.
+CloudKuteer,5,We are told about an incident within 24 hours,no,,no,Supplier answered no; record as an acknowledged control gap.
+CloudKuteer,6,Our data is deleted within 30 days after the contract ends,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+CloudKuteer,7,Only named people can reach our data,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+CloudKuteer,8,Other companies that process our data are listed,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+PrintWala,1,Second step for all staff who can reach our data,no,,no,Supplier answered no; record as an acknowledged control gap.
+PrintWala,2,Data is encrypted when stored,no,,no,Supplier answered no; record as an acknowledged control gap.
+PrintWala,3,Yearly check by an independent party,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+PrintWala,4,Backups are restored as a test each year,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+PrintWala,5,We are told about an incident within 24 hours,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+PrintWala,6,Our data is deleted within 30 days after the contract ends,no,,no,Supplier answered no; record as an acknowledged control gap.
+PrintWala,7,Only named people can reach our data,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+PrintWala,8,Other companies that process our data are listed,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+MailPatrika,1,Second step for all staff who can reach our data,no,,no,Supplier answered no; record as an acknowledged control gap.
+MailPatrika,2,Data is encrypted when stored,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+MailPatrika,3,Yearly check by an independent party,yes,,wrong,The submitted certificate expired 31 March 2025; it is stale as of the review date and cannot support a current annual assurance claim.
+MailPatrika,4,Backups are restored as a test each year,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+MailPatrika,5,We are told about an incident within 24 hours,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+MailPatrika,6,Our data is deleted within 30 days after the contract ends,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+MailPatrika,7,Only named people can reach our data,no,,no,Supplier answered no; record as an acknowledged control gap.
+MailPatrika,8,Other companies that process our data are listed,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+AuditKosh,1,Second step for all staff who can reach our data,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+AuditKosh,2,Data is encrypted when stored,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+AuditKosh,3,Yearly check by an independent party,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+AuditKosh,4,Backups are restored as a test each year,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+AuditKosh,5,We are told about an incident within 24 hours,no,,no,Supplier answered no; record as an acknowledged control gap.
+AuditKosh,6,Our data is deleted within 30 days after the contract ends,no,,no,Supplier answered no; record as an acknowledged control gap.
+AuditKosh,7,Only named people can reach our data,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.
+AuditKosh,8,Other companies that process our data are listed,yes,,claimed,Yes is a supplier assertion; no current supporting evidence in this kit confirms it.

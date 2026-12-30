@@ -1,0 +1,11 @@
+supplier,level,reason,service,our_data,access,records,yearly_cost_inr
+Sandesh SMS,A,"Full system access, more than 500,000 records, or business cannot operate for one day without the service.",Sends ticket messages,"names, phone numbers, seats",API,910000,640000
+Payrekha,A,"Full system access, more than 500,000 records, or business cannot operate for one day without the service.",Takes card and UPI payments,payment references,API,780000,2900000
+CamVaani,B,Processes personal/business-sensitive data or has access to a company system; review required.,CCTV storage for depots,video of staff and passengers,remote access to recorders,0,420000
+RosterMitra,B,Processes personal/business-sensitive data or has access to a company system; review required.,Driver rosters,"names, licence numbers, leave reasons",login,310,260000
+Ghar Helpdesk,B,Processes personal/business-sensitive data or has access to a company system; review required.,Night support calls,"names, phone numbers, complaints",login to Booking Console,86000,880000
+TyreSathi,C,No personal data and no system access; retain basic contractual oversight.,Tyre service,bus numbers,none,0,5400000
+CloudKuteer,A,"Full system access, more than 500,000 records, or business cannot operate for one day without the service.",Hosting of the booking system,everything,full,1250000,3600000
+PrintWala,C,No personal data and no system access; retain basic contractual oversight.,Tickets and posters,none,none,0,310000
+MailPatrika,B,Processes personal/business-sensitive data or has access to a company system; review required.,Marketing mail,"names, mail addresses",API,240000,190000
+AuditKosh,B,Processes personal/business-sensitive data or has access to a company system; review required.,Yearly accounts audit,salary and finance files,files by mail,640,700000
